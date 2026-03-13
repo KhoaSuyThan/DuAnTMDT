@@ -1,0 +1,41 @@
+﻿@model DuAnTMDT.Models.Category
+
+@{
+    ViewData["Title"] = "Chỉnh sửa danh mục";
+}
+
+<div class="container mt-4">
+    <div class="card shadow" style="max-width: 600px; margin: auto;">
+        <div class="card-header bg-warning text-dark d-flex justify-content-between align-items-center">
+            <h4 class="mb-0 text-uppercase" style="font-size: 1.1rem;">Chỉnh sửa danh mục</h4>
+            <span class="badge bg-dark">ID: @Model.Id</span>
+        </div>
+        <div class="card-body">
+            <form asp-action="Edit" method="post">
+                <input type="hidden" asp-for="Id" />
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Tên danh mục</label>
+                    <input asp-for="Name" class="form-control" placeholder="Nhập tên danh mục mới..." />
+                    <span asp-validation-for="Name" class="text-danger"></span>
+                </div>
+
+                <div class="alert alert-info py-2" style="font-size: 0.9rem;">
+                    <i class="bi bi-info-circle"></i> Thay đổi tên danh mục sẽ cập nhật hiển thị cho tất cả sản phẩm thuộc danh mục này.
+                </div>
+
+                <hr />
+                <div class="d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-secondary px-4">Quay lại</a>
+                    <button type="submit" class="btn btn-warning px-4 fw-bold">Cập nhật thay đổi</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

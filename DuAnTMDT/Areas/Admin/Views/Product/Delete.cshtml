@@ -1,0 +1,14 @@
+﻿@model DuAnTMDT.Models.Product
+
+<div class="container mt-5">
+    <div class="alert alert-danger shadow">
+        <h4 class="alert-heading font-weight-bold">XÁC NHẬN XÓA!</h4>
+        <p>Bạn có chắc chắn muốn xóa sản phẩm <strong>@Model.Name</strong> không? Hành động này không thể hoàn tác.</p>
+        <hr>
+        <form asp-action="Delete" method="post">
+            <input type="hidden" asp-for="Id" />
+            <button type="submit" class="btn btn-danger px-4">Đúng, Xóa nó!</button>
+            <a asp-action="Index" class="btn btn-secondary">Hủy bỏ</a>
+        </form>
+    </div>
+</div>

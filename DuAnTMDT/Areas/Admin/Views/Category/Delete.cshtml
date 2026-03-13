@@ -1,0 +1,15 @@
+﻿@model DuAnTMDT.Models.Category
+
+<div class="container mt-4">
+    <div class="alert alert-danger shadow border-2">
+        <h4 class="alert-heading fw-bold">⚠️ CẢNH BÁO QUAN TRỌNG!</h4>
+        <p>Bạn đang yêu cầu xóa danh mục: <strong>@Model.Name</strong>.</p>
+        <p class="mb-0 text-dark"><strong>Lưu ý:</strong> Khi xóa danh mục này, <strong>TẤT CẢ SẢN PHẨM</strong> thuộc danh mục này cũng sẽ bị xóa khỏi hệ thống.</p>
+        <hr>
+        <form asp-action="Delete" method="post">
+            <input type="hidden" asp-for="Id" />
+            <button type="submit" class="btn btn-danger px-4">Tôi hiểu, hãy xóa hết!</button>
+            <a asp-action="Index" class="btn btn-secondary">Hủy bỏ</a>
+        </form>
+    </div>
+</div>  

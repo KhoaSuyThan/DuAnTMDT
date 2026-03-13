@@ -1,0 +1,31 @@
+﻿@model DuAnTMDT.Models.Product
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<div class="container mt-5">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a asp-action="Index">Trang chủ</a></li>
+            <li class="breadcrumb-item active">@Model.Category?.Name</li>
+        </ol>
+    </nav>
+
+    <div class="row">
+        <div class="col-md-6 text-center">
+            <img src="@Model.ImageUrl" class="img-fluid rounded shadow" alt="@Model.Name">
+        </div>
+        <div class="col-md-6">
+            <h1 class="display-5 fw-bold">@Model.Name</h1>
+            <h3 class="text-danger mb-4">@Model.Price.ToString("N0") VNĐ</h3>
+            <p class="lead"><strong>Mô tả:</strong></p>
+            <p>@Model.Description</p>
+            <hr />
+            <p><strong>Loại sản phẩm:</strong> @Model.Category?.Name</p>
+
+            <button class="btn btn-success btn-lg mt-3">Thêm vào giỏ hàng</button>
+            <a asp-action="Index" class="btn btn-secondary btn-lg mt-3 ms-2">Quay lại</a>
+        </div>
+    </div>
+</div>

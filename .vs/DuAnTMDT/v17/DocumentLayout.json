@@ -1,0 +1,571 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\repositories\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\repositories\\efcategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|c:\\users\\aaa\\source\\repos\\duantmdt\\duantmdt\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4F80A5-D091-4690-B3CF-B62110950E1E}|DuAnTMDT\\DuAnTMDT.csproj|solutionrelative:duantmdt\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T13:52:22.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:29:08.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Views\\Category\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Views\\Category\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T04:28:23.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T04:28:07.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T04:27:53.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Models\\Category.cs",
+              "RelativeToolTip": "DuAnTMDT\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:24:20.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Program.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Program.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Program.cs",
+              "RelativeToolTip": "DuAnTMDT\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:29:09.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "DuAnTMDT\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:54:57.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EFCategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Repositories\\EFCategoryRepository.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Repositories\\EFCategoryRepository.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Repositories\\EFCategoryRepository.cs",
+              "RelativeToolTip": "DuAnTMDT\\Repositories\\EFCategoryRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAgwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:27:49.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T04:16:37.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T04:11:49.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswCoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T04:11:32.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAswGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:11:03.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T04:10:00.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Models\\Product.cs",
+              "RelativeToolTip": "DuAnTMDT\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:24:42.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T04:09:42.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "DuAnTMDT\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:36:49.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAswE4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:55:30.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:46:16.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "DuAnTMDT\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwFQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:44:59.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\appsettings.json",
+              "RelativeDocumentMoniker": "DuAnTMDT\\appsettings.json",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\appsettings.json",
+              "RelativeToolTip": "DuAnTMDT\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-13T03:40:46.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:48:21.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:39:22.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "DuAnTMDT\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:44:31.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswBYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:46:55.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:39:39.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "DuAnTMDT\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:33:31.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DuAnTMDT\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA9wCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:36:34.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "DuAnTMDT\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:32:41.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EFProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Repositories\\EFProductRepository.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Repositories\\EFProductRepository.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Repositories\\EFProductRepository.cs",
+              "RelativeToolTip": "DuAnTMDT\\Repositories\\EFProductRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAswDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:30:44.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "DuAnTMDT\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:30:30.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Repositories\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "DuAnTMDT\\Repositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:27:37.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "DuAnTMDT\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:26:19.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "DuAnTMDT\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\aaa\\source\\repos\\DuAnTMDT\\DuAnTMDT\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "DuAnTMDT\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:19:48.971Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
